@@ -1,6 +1,6 @@
 public class StudentController {
 
     public void controller() {
-        System.out.println("Student Controller funcionando");
+        System.out.println("Student Controller - Sprint 1");
     }
 }
