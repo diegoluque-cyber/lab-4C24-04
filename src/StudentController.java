@@ -1,6 +1,6 @@
 public class StudentController {
 
     public void controller() {
-        // TODO
+        System.out.println("Student Controller funcionando");
     }
 }
